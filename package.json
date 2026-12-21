@@ -1,0 +1,33 @@
+{
+  "name": "virashop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "offline": "node scripts/build-offline.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "build": "vite build && node scripts/prepare-sites-build.mjs",
+    "preview": "vite preview",
+    "test:sites": "node --test tests/sites-worker.test.mjs",
+    "mock": "node tests/mock-provider.mjs",
+    "pretest": "npm run build"
+  },
+  "dependencies": {
+    "@fontsource-variable/montserrat": "^5.3.1",
+    "@vitejs/plugin-react": "5.0.4",
+    "lucide-react": "^1.94.0",
+    "mediabunny": "^1.66.8",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "vite": "6.4.6"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.12",
+    "prettier": "^3.6.2"
+  },
+  "description": "A browser-based e-commerce video studio with local MP4 export and opt-in text and video model adapters.",
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
